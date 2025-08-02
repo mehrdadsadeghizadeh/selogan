@@ -1,0 +1,78 @@
+.Capmaing {
+  margin-top: 120px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  align-items: center;
+  gap: 40px;
+}
+.Capmaing__title span {
+  font-size: 32px;
+  font-weight: bold;
+  color: #343b46;
+}
+.Capmaing__filtering {
+  display: flex;
+  justify-content: center;
+  background-color: #4263eb0d;
+  border-radius: 14px;
+  padding: 20px 18px;
+}
+.Capmaing__filtering___title {
+  font-size: 16px;
+  color: #000000;
+  font-weight: 600;
+  margin-left: 30px;
+}
+.Capmaing__filtering___items {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+.Capmaing__filtering___items span {
+  cursor: pointer;
+  color: #0000004d;
+  font-size: 16px;
+  transition: all 200ms;
+}
+.Capmaing__filtering___items span:hover {
+  font-weight: bold;
+  color: #4263eb;
+}
+.Capmaing__boxs {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+@media only screen and (max-width: 750px) {
+  .Capmaing__boxs .SalesCampaignBox__wrapper___img img {
+    width: 260px;
+  }
+}
+@media only screen and (max-width: 638px) {
+  .Capmaing__boxs {
+    justify-content: center;
+  }
+  .Capmaing__boxs .SalesCampaignBox {
+    width: 100%;
+  }
+  .Capmaing__boxs .SalesCampaignBox__wrapper___img img {
+    width: 320px;
+    height: 150px;
+  }
+  .Capmaing__filtering___items span{
+    text-wrap: nowrap;
+  }
+  .Capmaing__filtering{
+    width: 100%;
+    padding: 20px 58px 20px 18px;
+    overflow: auto;
+  }
+}
+@media only screen and (max-width: 420px) {
+  .Capmaing__filtering___title {
+    margin-right: 100px;
+}
+}

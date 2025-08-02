@@ -1,0 +1,143 @@
+.contact {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  margin-top: 120px;
+}
+.contact__rightBar div {
+  margin-top: 20px;
+}
+.contact__rightBar__title {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+.contact__rightBar__title span {
+  font-size: 44px;
+  font-weight: bold;
+  color: #343b46;
+}
+.contact__rightBar__text p {
+  width: 100%;
+  font-size: 20px;
+  color: #526277;
+  line-height: 30px;
+  margin-top: 34px;
+}
+.contact__rightBar__wayCommunication___item,
+.contact__rightBar__address___item {
+  width: 300px;
+}
+.contact__rightBar__wayCommunication {
+  display: flex;
+  gap: 80px;
+}
+.contact__rightBar__wayCommunication___item {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.contact__rightBar__wayCommunication___item span:nth-child(1) {
+  font-size: 20px;
+  font-weight: bold;
+  color: #4263eb;
+}
+.contact__rightBar__wayCommunication___item span:nth-child(2) {
+  font-size: 16px;
+  font-weight: bold;
+  color: #343b46;
+}
+.contact__rightBar__address {
+  display: flex;
+  gap: 80px;
+}
+.contact__rightBar__address___item {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.contact__rightBar__address___item span:nth-child(1) {
+  font-size: 20px;
+  font-weight: bold;
+  color: #4263eb;
+}
+.contact__rightBar__address___item span:nth-child(2) {
+  font-size: 16px;
+  font-weight: bold;
+  color: #343b46;
+  line-height: 25px;
+}
+.contact__rightBar___joining {
+  padding-top: 20px;
+}
+.contact__rightBar___joining span {
+  font-size: 20px;
+  color: #677990;
+}
+.contact__rightBar___joining .Footer__item___seloganMe___icons {
+  margin-top: 0 !important;
+}
+/* -------------------------------------------------------left bar------------------------------------------------------------ */
+.contact__leftBAr {
+  width: 560px;
+}
+.contact__leftBAr form div {
+  margin-top: 35px;
+}
+.contact__leftBAr__form__titleInout {
+  margin-bottom: 20px;
+}
+.contact__leftBAr__form__titleInout span:nth-child(1) {
+  font-size: 16px;
+  font-weight: bold;
+  color: #343b46;
+}
+.contact__leftBAr__form__titleInout span:nth-child(2) {
+  font-size: 12px;
+  font-weight: bold;
+  color: #8696aa;
+  margin-right: 10px;
+}
+.contact__leftBAr__form___input input {
+  width: 100%;
+  height: 48px;
+  border-radius: 8px;
+  padding: 8px 20px 12px 20px;
+  border: 1px solid #d5dbe2;
+  outline: none;
+}
+.contact__leftBAr__form___input input:focus {
+  border: 2px solid #4263eb !important;
+}
+.contact__leftBAr__form___btn input {
+  width: 100%;
+  height: 70px;
+  border-radius: 22px;
+  background-color: #4263eb;
+  color: white;
+  border: none;
+}
+@media only screen and (max-width: 1200px) {
+  .contact {
+    gap: 30px;
+  }
+  .contact__rightBar__title span {
+    font-size: 26px;
+  }
+  .contact__rightBar__text p {
+    width: 80%;
+    font-size: 16px;
+  }
+  .contact__rightBar__address,
+  .contact__rightBar__wayCommunication {
+    gap: 20px;
+  }
+}
+@media only screen and (max-width: 1100px) {
+  .contact {
+    flex-direction: column;
+  }
+  .contact__leftBAr {
+    width: 100%;
+  }
+}

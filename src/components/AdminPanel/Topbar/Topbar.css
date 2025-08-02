@@ -1,0 +1,76 @@
+.Topbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 250px;
+  background-color: #f8fafc;
+  height: 90px;
+  z-index: 99999;
+  transition: all 200ms ease-in;
+}
+.Topbar__items {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 40px;
+  text-align: right;
+}
+.Topbar__items___adminName {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  color: rgb(50, 50, 50);
+  font-size: 16px;
+  font-weight: bold;
+}
+.Topbar__items___adminName span {
+  color: rgb(20, 126, 255);
+  font-weight: bold;
+}
+.Topbar__items___icon{
+  display: none;
+  width: 30px;
+  height: 30px;
+}
+.Topbar__item__btn {
+  display: flex;
+  gap: 30px;
+}
+.Topbar__items___btn button {
+  padding: 12px 18px;
+  cursor: pointer;
+  background: linear-gradient(90deg, #8598e8 0%, #4263eb 100%);
+  border: none;
+  color: white;
+  border-radius: 12px;
+  font-size: 16px;
+}
+.Topbar__items___btn:nth-child(2) button {
+  background: rgb(239, 65, 65);
+}
+
+@media only screen and (max-width: 976px) {
+  .Topbar {
+    right: 0;
+  }
+  .Topbar__items___icon{
+    display: block;
+  }
+  .Topbar__items___adminName div{
+   display: none;
+  }
+}
+@media only screen and (max-width: 450px) {
+  .Topbar__item__btn {
+    gap: 10px;
+  }
+  .Topbar__items___btn button {
+    padding: 12px 10px;
+    font-size: 14px;
+  }
+  .Topbar__items {
+    padding: 0 20px;
+  }
+}

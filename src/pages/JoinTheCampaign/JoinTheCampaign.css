@@ -1,0 +1,208 @@
+.JoinTheCampaign {
+  margin-top: 140px;
+}
+.JoinTheCampaign__welcome {
+  width: 420px;
+  height: 60px;
+  display: flex;
+  padding: 20px;
+  border-radius: 12px;
+  align-items: center;
+  color: #14cc8f;
+  background-color: #f3fdf9;
+  font-weight: bold;
+  font-size: 18px;
+}
+.JoinTheCampaign__Tables {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+}
+.JoinTheCampaign__CampaignInformation___title {
+  width: 400px;
+  height: 55px;
+  margin-top: 60px;
+  display: flex;
+  padding: 20px;
+  border-radius: 12px;
+  align-items: center;
+  color: #432dd7;
+  background-color: #eef2ff;
+  font-weight: bold;
+  font-size: 18px;
+  border-bottom: 2px solid #7c86ff;
+}
+.JoinTheCampaign__CampaignInformation___items {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin-top: 10px;
+}
+.JoinTheCampaign__CampaignInformation___item {
+  width: 400px;
+  height: 45px;
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  align-items: center;
+  color: #432dd7;
+  background-color: #eef2ff;
+  border-radius: 7px;
+  border: 1px solid rgb(227, 227, 227);
+  font-weight: bold;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 100ms ease-in;
+}
+.JoinTheCampaign__CampaignInformation___item:hover {
+  color: #1447e6;
+  background-color: #dbeafe;
+}
+.JoinTheCampaign__CampaignInformation___item span:nth-child(2) {
+  width: 150px;
+  text-align: right;
+}
+.JoinTheCampaign__Tables___RiskManagement___title {
+  width: 400px;
+  height: 55px;
+  margin-top: 60px;
+  display: flex;
+  padding: 20px;
+  border-radius: 12px;
+  align-items: center;
+  color: #ff2056;
+  background-color: #fff1f2;
+  font-weight: bold;
+  font-size: 18px;
+  border-bottom: 2px solid #ff637e;
+}
+.JoinTheCampaign__Tables___RiskManagement___items {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin-top: 10px;
+}
+.JoinTheCampaign__Tables___RiskManagement___item {
+  width: 400px;
+  height: 45px;
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  align-items: center;
+  color: #ff2056;
+  background-color: #fff1f2;
+  border-radius: 7px;
+  border: 1px solid rgb(227, 227, 227);
+  font-weight: bold;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 100ms ease-in;
+}
+.JoinTheCampaign__Tables___RiskManagement___item:hover {
+  color: #ec253f;
+  background-color: #ffe4e6;
+}
+.JoinTheCampaign__Tables___RiskManagement___item___icon {
+  width: 20px;
+  height: 20px;
+  margin-bottom: -6px;
+}
+.JoinTheCampaign__Tables
+  .CapmaingDetail__product__box
+  .CapmaingDetail__product__wrapper___footer___btns
+  button {
+  background-color: transparent;
+  color: #1447e6;
+  font-weight: bold;
+}
+.CapmaingDetail__product__box___img {
+  text-align: center;
+}
+.CapmaingDetail__product__box___img img {
+  width: 290px;
+  height: 220px;
+  object-fit: cover;
+}
+.JoinTheCampaign__Tables
+  .CapmaingDetail__product__box
+  .CapmaingDetail__product__wrapper___header {
+  margin-top: 0;
+}
+.JoinTheCampaign__Tables .CapmaingDetail__product__box {
+  margin-top: 60px;
+}
+.JoinTheCampaign__TableTimes {
+  margin-top: 40px;
+}
+.JoinTheCampaign__TableTimes___title span {
+  font-size: 30px;
+  font-weight: bold;
+}
+.JoinTheCampaign__TableTimes {
+  width: 100%;
+}
+.JoinTheCampaign__TableTimes___items {
+  margin-top: 40px;
+}
+.JoinTheCampaign__TableTimes___items tr {
+  height: 40px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  text-align: right;
+  margin-top: 5px;
+  background-color: #ecfdf5;
+  color: #36bba7;
+  border: 1px solid #5ee9b5;
+  border-radius: 12px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 200ms;
+}
+.JoinTheCampaign__TableTimes___items tr:hover {
+  background-color: #d0fae5;
+}
+.JoinTheCampaign__TableTimes___items tr td {
+  width: 170px;
+}
+.JoinTheCampaign__TableTimes___items tr th {
+  width: 170px;
+}
+.JoinTheCampaign__TableTimes___items___title {
+  border-bottom: 2px solid #5ee9b5 !important;
+  background-color: #d0fae5 !important;
+  color: #37bc7d !important;
+}
+@media only screen and (max-width: 1300px) {
+  .JoinTheCampaign__Tables {
+    width: 100%;
+    flex-wrap: wrap;
+  }
+}
+@media only screen and (max-width: 830px) {
+  .JoinTheCampaign__Tables {
+    flex-direction: column;
+    justify-content: center;
+    width: 100%;
+  }
+  .JoinTheCampaign__CampaignInformation___item {
+    width: 100%;
+  }
+  .JoinTheCampaign__CampaignInformation___title {
+    width: 100%;
+  }
+  .JoinTheCampaign__Tables___RiskManagement___title {
+    width: 100%;
+  }
+  .JoinTheCampaign__Tables___RiskManagement___item {
+    width: 100%;
+  }
+  .JoinTheCampaign__welcome {
+    width: 100%;
+    line-height: 30px;
+  }
+  .JoinTheCampaign__TableTimes___items tr {
+    font-size: 15px;
+  }
+}

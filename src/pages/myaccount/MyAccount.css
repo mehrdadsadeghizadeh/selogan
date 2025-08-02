@@ -1,0 +1,286 @@
+.container-MayAccont {
+  margin: 150px;
+  display: flex;
+  justify-content: center;
+}
+.MayAccont {
+  width: 90%;
+  border: 1px solid rgb(239, 239, 239);
+  border-radius: 7px;
+  padding: 24px;
+}
+.MayAccont__title {
+  font-size: 20px;
+  font-weight: bold;
+  color: rgb(48, 46, 46);
+}
+.userInfo {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.userInfo__item {
+  color: rgb(94, 94, 94);
+  margin-top: 28px;
+}
+.userInfo__item p {
+  text-align: right;
+}
+.userInfo__item input {
+  width: 250px;
+  outline: none;
+  border-color: rgb(114, 114, 114);
+  border-radius: 20px;
+  border: none;
+  padding: 8px 9px;
+  transition: all 0.3s ease-in;
+  background-color: #ffffff0d !important;
+  color: black;
+  box-shadow: 0px -1px 6px #bbd2f8 inset;
+  margin-top: 20px;
+}
+.userInfo__item input:focus {
+  border-bottom: 1px solid rgb(123, 123, 123);
+}
+.saveInfoBtn button {
+  padding: 14px 28px;
+  cursor: pointer;
+  background: linear-gradient(90deg, #8598e8 0%, #4263eb 100%);
+  border: none;
+  color: white;
+  border-radius: 12px;
+  font-size: 16px;
+}
+.MayAccont__footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-around;
+  margin-top: 60px;
+}
+.MayAccont__orders {
+  display: flex;
+  color: black;
+  justify-content: center;
+  align-items: center;
+}
+.MayAccont__orders button {
+  width: 120px;
+  font-size: 12px;
+  border-radius: 7px;
+  padding: 3px 0;
+  cursor: pointer;
+  color: white;
+  background: linear-gradient(90deg, #8598e8 0%, #4263eb 100%);
+  transition: all 0.3s ease-in;
+  border: none;
+  border: none;
+}
+.MayAccont__orders__text {
+  margin-left: 5px;
+}
+.logOut {
+  display: flex;
+  color: black;
+  cursor: pointer;
+  align-items: center;
+}
+.logOut p {
+  font-size: 14px;
+}
+.logOut__icon {
+  font-size: 1.3rem;
+  margin-top: 2px;
+  margin-left: 3px;
+}
+/* --------------------------------------------------------box my capmaing---------------------------------------------------------------- */
+.MyCapmaing__title {
+  font-size: 20px;
+  font-weight: bold;
+  color: rgb(48, 46, 46);
+  margin-top: 40px;
+}
+.showOrders__boxs {
+  margin-left: auto;
+  margin-right: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  margin-top: 20px;
+}
+.showOrders__box {
+  width: 100%;
+  display: flex;
+  padding: 15px;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+  background-color: cadetblue;
+  border-radius: 7px;
+  color: white;
+}
+.showOrders__box__img {
+  width: 250px !important;
+  height: 190px !important;
+}
+.imgOrderBox {
+  width: 100% !important;
+  height: 100% !important;
+  border-radius: 9px;
+}
+.showOrders__box__informationProduct {
+  display: flex;
+  margin-bottom: 16px;
+}
+
+.showOrders__box__informationProduct__namepro p {
+  color: white;
+  margin: 9px 0;
+}
+.showOrders__box__informationProduct__vlauepro p {
+  margin-right: 12px;
+  margin: 9px 12px 0;
+}
+
+.showOrders__box__Description {
+  width: 400px;
+}
+.showOrders__box__Description__text {
+  font-size: 0.9rem;
+  margin-bottom: 14px;
+  line-height: 20px;
+}
+.showOrders__box__btnconselOrder button:nth-child(1) {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  background: rgb(230, 69, 57);
+  border: none;
+  color: rgb(248, 248, 248);
+  font-size: 14px;
+  padding: 12px 24px;
+  border-radius: 7px;
+  cursor: pointer;
+}
+.showOrders__box__btnconselOrder button:nth-child(2) {
+  position: absolute;
+  bottom: 10px;
+  left: 150px;
+  background: rgb(9, 107, 110);
+  border: none;
+  color: rgb(248, 248, 248);
+  font-size: 14px;
+  padding: 12px 24px;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+@media only screen and (max-width: 875px) {
+  .container-MayAccont {
+    margin: 170px 10px;
+  }
+  .MayAccont {
+    width: 100%;
+    padding: 14px 10px;
+  }
+  .MayAccont__orders {
+    font-size: 12px;
+  }
+}
+@media only screen and (max-width: 765px) {
+  .container-MayAccont {
+    margin: 100px 10px;
+  }
+  .saveInfoBtn button {
+    padding: 12px 18px;
+  }
+  .MayAccont__orders button {
+    padding: 6px 0;
+  }
+  .userInfo {
+    flex-direction: column;
+  }
+  .userInfo__item input {
+    width: 100%;
+  }
+}
+@media only screen and (max-width: 1200px) {
+  .showOrders__box {
+    width: 100%;
+    padding: 10px 10px 50px;
+  }
+  .showOrders__box__informationProduct__namepro {
+    margin-right: 12px;
+  }
+  .showOrders__box__informationProduct__vlauepro {
+    width: 110px;
+  }
+  .showOrders__box__informationProduct__namepro,
+  .showOrders__box__informationProduct__vlauepro,
+  .showOrders__box__informationProduct__namepro {
+    font-size: 13px;
+  }
+  .showOrders__box__Description__text {
+    font-size: 13px;
+  }
+}
+@media only screen and (max-width: 992px) {
+  .showOrders__box__Description__text {
+    font-size: 12px;
+  }
+  .showOrders__box__informationProduct__vlauepro p {
+    margin-right: 6px;
+  }
+  .showOrders__box__Description {
+    width: 300px;
+  }
+}
+@media only screen and (max-width: 768px) {
+  .showOrders__box {
+    flex-direction: column;
+  }
+  .showOrders__box__img img {
+    width: 100%;
+  }
+  .showOrders__box__informationProduct,
+  .showOrders__box__Description,
+  .showOrders__box__btnconselOrder {
+    margin-left: auto;
+    margin-right: 30px;
+    margin-top: 10px;
+  }
+  .showOrders__box__btnconselOrder button {
+    position: relative;
+  }
+  .showOrders__box__Description {
+    width: auto;
+  }
+  .showOrders__box__informationProduct {
+    margin: 0;
+    width: 90%;
+  }
+  .showOrders__box__informationProduct__vlauepro {
+    width: 90%;
+  }
+  .showOrders__box__informationProduct__namepro {
+    width: 50%;
+  }
+  .showOrders__box__informationProduct__vlauepro p {
+    margin-right: 0px;
+  }
+  .showOrders__box__btnconselOrder button {
+    padding: 7px 12px;
+  }
+}
+@media only screen and (max-width: 380px) {
+  .showOrders__box__btnconselOrder button:nth-child(1) {
+    font-size: 12px;
+    padding: 12px 12px;
+  }
+  .showOrders__box__btnconselOrder button:nth-child(2) {
+    left: 110px;
+    font-size: 13px;
+    padding: 12px 12px;
+  }
+}

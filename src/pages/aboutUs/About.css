@@ -1,0 +1,263 @@
+.About {
+  margin-top: 150px;
+}
+.About__header__title {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+}
+.About__header__title button {
+  width: 185px;
+  height: 42px;
+  border-radius: 500px;
+  padding: 8px 24px;
+  background-color: #4263eb1a;
+  color: #4263eb;
+  font-size: 18px;
+  font-weight: bold;
+  border: none;
+}
+.About__header__title {
+  font-size: 48px;
+  font-weight: bold;
+  color: #343b46;
+}
+.About__header___boxs {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+.About__header___box {
+  display: flex;
+  gap: 40px;
+  align-items: center;
+  margin-top: 75px;
+  padding: 22px 15px;
+  border-radius: 20px;
+  transition: all 210ms ease-in;
+  cursor: pointer;
+}
+.About__header___box div:nth-child(2) {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.About__header___box___title {
+  font-size: 24px;
+  font-weight: bold;
+  color: #343b46;
+}
+.About__header___box__text {
+  width: 300px;
+  font-size: 18px;
+  color: #526277;
+}
+.About__header___box__iconParent {
+  padding: 10px;
+  background-color: #4263eb1a;
+  border-radius: 500px;
+}
+.About__header___box__icon {
+  width: 27px;
+  height: 27px;
+  color: #4263eb;
+}
+.About__header___box:hover {
+  background-color: #4263eb;
+}
+
+.About__header___box:hover .About__header___box___title,
+.About__header___box:hover .About__header___box__text {
+  color: white;
+}
+.About__header___box:hover .About__header___box__iconParent {
+  background-color: white;
+}
+/* ----------------------------------------------------------------------------------------------------------------- */
+.About__perspective {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  margin-top: 120px;
+}
+.About__perspective___title,
+.About__perspective___titleUs {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+.About__perspective___title button {
+  width: 228px;
+  height: 42px;
+  border-radius: 500px;
+  padding: 8px 24px;
+  background-color: #f5f3ff;
+  border: none;
+  color: #4263eb;
+  font-weight: bold;
+}
+.About__perspective___title span {
+  font-size: 40px;
+  font-weight: bold;
+  color: #343b46;
+}
+.About__perspective___titleUs span {
+  font-size: 30px;
+  font-weight: bold;
+  color: #4263eb;
+}
+.About__perspective___titleUs p {
+  width: 600px;
+  font-size: 20px;
+  font-weight: bold;
+  color: #526277;
+  line-height: 30px;
+}
+/* __________________________________________________________________________________________________________________________ */
+.About__mission {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  margin-top: 60px;
+  align-items: center;
+}
+.About__mission___icon {
+  width: 200px;
+  height: 200px;
+  color: #4263eb;
+}
+.About__mission___items {
+  width: 600px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+.About__mission___items span {
+  font-size: 30px;
+  font-weight: bold;
+  color: #4263eb;
+}
+.About__mission___item p {
+  padding-bottom: 40px;
+  font-size: 20px;
+  font-weight: bold;
+  color: #343b46;
+  border-bottom: 1px solid #d5dbe2;
+}
+/* ----------------------------------------------------------------------------------------------------------------------------------- */
+.About__Acquaintance {
+  margin-top: 120px;
+}
+.About__Acquaintance___title {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 30px;
+}
+.About__Acquaintance___title button {
+  width: 144px;
+  height: 42px;
+  border-radius: 500px;
+  padding: 8px 24px;
+  background-color: #f5f3ff;
+  color: #4263eb;
+  font-size: 18px;
+  font-weight: bold;
+  border: none;
+}
+.About__Acquaintance___title span {
+  font-weight: bold;
+  font-size: 40px;
+  color: #343b46;
+}
+.About__Acquaintance___title p {
+  width: 700px;
+  line-height: 30px;
+  font-size: 18px;
+  color: #677990;
+}
+.About__Acquaintance___boxs {
+  display: flex;
+  gap: 30px;
+  justify-content: space-between;
+}
+.About__Acquaintance___box {
+  margin-top: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+.About__Acquaintance___box div {
+  width: 280px;
+  height: 260px;
+  border-radius: 20px;
+  background-color: #4263eb1a;
+}
+.About__Acquaintance___box___name {
+  font-size: 24px;
+  font-weight: bold;
+  color: #4263eb;
+}
+.About__Acquaintance___box___j {
+  font-size: 18px;
+  color: #677990;
+}
+@media only screen and (max-width: 1300px) {
+  .About__Acquaintance___boxs {
+    flex-wrap: wrap;
+  }
+}
+@media only screen and (max-width: 900px) {
+  .About__header___boxs {
+    justify-content: center;
+  }
+  .About__perspective,
+  .About__mission {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 60px;
+  }
+  .About__header__title {
+    font-size: 30px;
+  }
+  .About__perspective___titleUs p {
+    width: 100%;
+  }
+  .About__mission___items,
+  .About__Acquaintance___title p {
+    width: 100%;
+  }
+}
+@media only screen and (max-width: 660px) {
+  .About__Acquaintance___boxs {
+    justify-content: center;
+  }
+  .About__header___box {
+    gap: 15px;
+    margin-top: 45px;
+    padding: 15px 9px;
+  }
+  .About__header___box___title {
+    font-size: 18px;
+  }
+  .About__header___box__text {
+    width: 100%;
+    font-size: 16px;
+  }
+  .About__perspective___title span {
+    font-size: 30px;
+     line-height: 30px;
+}
+.About__mission___item p {
+    padding-bottom: 30px;
+    font-size: 18px;
+}
+.About__Acquaintance___title span {
+    font-size: 30px;
+}
+}

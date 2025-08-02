@@ -1,0 +1,123 @@
+.nav {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  padding: 32px 64px;
+  background: white;
+  z-index: 99999;
+}
+.nav__item__brand {
+  display: flex;
+  gap: 8px;
+}
+.nav__item__brand span {
+  font-weight: bold;
+  font-size: 32px;
+  color: rgba(66, 99, 235, 1);
+}
+.nav__items {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.nav__item__links {
+  display: flex;
+  position: relative;
+  gap: 35px;
+}
+.nav__item__lin {
+  padding: 12px 24px;
+  cursor: pointer;
+  color: rgb(108, 108, 108);
+}
+.nav__item__lin:hover {
+  color: rgba(66, 99, 235, 1);
+  background: rgba(66, 99, 235, 0.1);
+  border-radius: 500px;
+}
+
+.nav__item__lin__activ{
+  color: rgba(66, 99, 235, 1);
+  background: rgba(66, 99, 235, 0.1);
+  border-radius: 500px;
+}
+
+.nav__item__lin span {
+  font-size: 17px;
+  font-weight: bold;
+}
+.nav__item__lin span {
+  white-space: nowrap;
+}
+.nav__item__btn button {
+  padding: 12px 24px;
+  border-radius: 500px;
+  background-color: rgba(245, 111, 77, 1);
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 700;
+}
+.nav__item__iconParent {
+  display: none;
+}
+.nav__item__icon {
+  width: 30px;
+  height: 30px;
+}
+.nav__item__iconClose {
+  display: none;
+  width: 20px;
+  height: 20px;
+  position: absolute;
+  top: 20px;
+  left: 30px;
+  color: #6b6a6a;
+}
+.acont__sm {
+  display: none;
+}
+@media only screen and (max-width: 960px) {
+  .nav {
+    padding: 32px 18px;
+  }
+  .nav__item__lin span {
+    font-size: 15px;
+  }
+  .nav__item__brand span {
+    font-size: 28px;
+  }
+  .nav__item__btn button {
+    font-size: 14px;
+  }
+  .nav__item__links {
+    gap: 15px;
+  }
+}
+@media only screen and (max-width: 750px) {
+  .nav__item__btn button {
+    display: none;
+  }
+  .acont__sm {
+    display: block;
+  }
+  .nav__item__iconClose {
+    display: block;
+  }
+  .nav__item__links {
+    width: 256px;
+    height: 100vh;
+    padding: 60px 40px;
+    flex-direction: column;
+    position: fixed;
+    top: 0;
+    left: -256px;
+    background-color: #f8fafc;
+    transition: all 220ms ease-in;
+  }
+  .nav__item__iconParent {
+    display: block;
+  }
+}

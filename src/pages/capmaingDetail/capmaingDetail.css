@@ -1,0 +1,186 @@
+.CapmaingDetail {
+  text-align: center;
+  align-items: center;
+}
+.CapmaingDetail__product {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+  align-items: center;
+  margin-top: 180px;
+}
+.CapmaingDetail__product___img img {
+  width: 357px;
+  height: 184px;
+  object-fit: cover;
+}
+.CapmaingDetail__product__Description {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  text-align: right;
+}
+.CapmaingDetail__product__Description___title {
+  font-size: 23px;
+  font-weight: bold;
+  color: #343b46;
+}
+.CapmaingDetail__product__Description___text {
+  width: 500px;
+  font-size: 14px;
+  line-height: 30px;
+  color: #00000099;
+}
+.CapmaingDetail__product__Description___Dimensions {
+  display: flex;
+  gap: 30px;
+  font-size: 14px;
+}
+.CapmaingDetail__product__Description___Dimensions div span:nth-child(1) {
+  color: #4263eb;
+}
+.CapmaingDetail__product__Description__ShippingTime {
+  font-size: 24px;
+  font-weight: bold;
+}
+/* ------------------------------------------------------------------------------------------------------------ */
+.CapmaingDetail__product__box {
+  padding: 10px 20px 40px;
+  border-radius: 15px;
+  border: 3px solid #4263eb1a;
+  background-color: #4263eb05;
+}
+.CapmaingDetail__product__wrapper___header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 56px;
+  gap: 40px;
+}
+.CapmaingDetail__product__wrapper___header___title,
+.CapmaingDetail__product__wrapper___header___time {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.CapmaingDetail__product__wrapper___header___title span:nth-child(1) {
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 26px;
+  color: #000000;
+}
+.CapmaingDetail__product__wrapper___header___title span:nth-child(2) {
+  font-weight: 600;
+  font-size: 16px;
+  color: #00000099;
+}
+.CapmaingDetail__product__wrapper___header___time {
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 16px;
+  color: #4263eb;
+}
+.CapmaingDetail__product__wrapper___slider {
+  margin-top: 40px;
+}
+.CapmaingDetail__product__wrapper___slider span {
+  font-size: 12px;
+  font-weight: bold;
+}
+.CapmaingDetail__product__wrapper___footer {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+  align-items: center;
+}
+.CapmaingDetail__product__wrapper___footer___price___pay {
+  display: flex;
+  flex-direction: column;
+}
+.CapmaingDetail__product__wrapper___footer___price___pay svg {
+  margin-bottom: 4px;
+}
+.CapmaingDetail__product__wrapper___footer___price___pay span:nth-child(2) {
+  font-style: Bold;
+  font-size: 26px;
+  color: #4263eb;
+}
+.CapmaingDetail__product__wrapper___footer___price___discount {
+  margin-top: 10px;
+}
+.CapmaingDetail__product__wrapper___footer___price___discount
+  span:nth-child(2) {
+  width: 35px;
+  height: 23px;
+  padding: 2px;
+  border-radius: 7px;
+  background-color: #4263eb;
+  color: white;
+  font-size: 12px;
+  margin-left: 10px;
+}
+.CapmaingDetail__product__wrapper___footer___price___discount
+  span:nth-child(1) {
+  font-style: Bold;
+  font-size: 16px;
+  color: #0000004d;
+  text-decoration-line: line-through;
+}
+.CapmaingDetail__product__wrapper___footer___btns {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.CapmaingDetail__product__wrapper___footer___btns button {
+  height: 48px;
+  border-radius: 20px;
+  padding: 0px 16px;
+  background-color: #4263eb;
+  color: white;
+  border: none;
+  font-size: 14px;
+  cursor: pointer;
+}
+/* -----------------------------------------------------start Related campaigns --------------------------------------------------*/
+.CapmaingDetail {
+  margin-top: 90px;
+  text-align: right;
+}
+.CapmaingDetail___title {
+  font-size: 32px;
+  font-weight: bold;
+  color: #343b46;
+}
+.CapmaingDetail___boxs {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+  margin-top: 30px;
+}
+@media only screen and (max-width: 1300px) {
+  .CapmaingDetail__product {
+    flex-wrap: wrap;
+  }
+}
+@media only screen and (max-width: 1000px) {
+  .CapmaingDetail__product {
+    justify-content: center;
+    gap: 50px;
+  }
+  .CapmaingDetail__product__Description___text {
+    width: 100%;
+  }
+  .CapmaingDetail__product__wrapper___header___title span:nth-child(1) {
+    font-size: 20px;
+  }
+}
+@media only screen and (max-width: 400px) {
+  .CapmaingDetail__product__wrapper___footer {
+    justify-content: center;
+    flex-direction: column;
+    gap: 30px;
+  }
+  .CapmaingDetail__product__wrapper___header {
+    gap: 10px;
+  }
+}

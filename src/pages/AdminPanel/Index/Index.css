@@ -1,0 +1,73 @@
+.Index {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  padding: 40px;
+  margin: 120px 260px 0 0;
+}
+.Index__users___title {
+  margin-top: 450px;
+  text-align: right;
+}
+.Index__users___title span {
+  font-size: 18px;
+  font-weight: bold;
+  color: rgb(49, 48, 48);
+}
+.Index__users___TableTimes___items {
+  margin-top: 40px;
+}
+.Index__users___TableTimes___items tr {
+  padding: 0 10px;
+  height: 40px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  text-align: right;
+  margin-top: 5px;
+  background-color: #dbeafe;
+  color: #51a2ff;
+  border: 1px solid #8ec5ff;
+  border-radius: 12px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 200ms;
+}
+.Index__users___TableTimes___items tr:hover {
+  background-color: #bedbff;
+}
+.Index__users___TableTimes___items tr td {
+  width: 170px;
+}
+.Index__users___TableTimes___items tr th {
+  width: 170px;
+}
+.Index__users___TableTimes___items___title {
+  border-bottom: 2px solid #8ec5ff !important;
+  background-color: #bedbff !important;
+  color: #3c78fa !important;
+}
+@media only screen and (max-width: 976px) {
+  .Index {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    padding: 40px;
+    margin: 150px 0 0 0;
+  }
+}
+@media only screen and (max-width: 720px) {
+      .Index {
+        padding: 10px;
+        margin: 150px 0 0 0;
+        justify-content: center;
+    }
+  .Index__users___TableTimes___items tr {
+    padding: 0px 5px;
+    font-size: 12px;
+  }
+  .Index__users___title {
+    margin-top: 220px;
+}
+}

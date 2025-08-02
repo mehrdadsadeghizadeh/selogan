@@ -1,0 +1,60 @@
+.blogpost {
+  margin-top: 140px;
+}
+.blogpost__header {
+  text-align: center;
+}
+.blogpost__header img {
+  width: 100%;
+  height: 580px;
+  border-radius: 12px;
+  object-fit: cover;
+}
+.blogpost__title {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 60px;
+}
+.blogpost__title span:nth-child(1) {
+  font-size: 40px;
+  font-weight: bold;
+  color: #333333;
+}
+.blogpost__title span:nth-child(2) {
+  font-size: 18px;
+  font-weight: bold;
+  color: #00000066;
+}
+.blogpost__Description p {
+  line-height: 30px;
+  margin-top: 40px;
+  color: #000000b2;
+  font-size: 16px;
+}
+.blogpost__Subscription {
+  display: flex;
+  gap: 20px;
+  justify-content: left;
+  align-items: center;
+  margin-top: 70px;
+}
+.blogpost__Subscription___title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #161515;
+}
+.blogpost__Subscription___icons {
+  display: flex;
+  gap: 10px;
+}
+.blogpost__Subscription___iconVartical {
+  width: 28px;
+  height: 28px;
+  color: #dad8d8;
+}
+@media only screen and (max-width: 750px) {
+  .blogpost__title span:nth-child(1) {
+    font-size: 20px;
+    line-height: 30px;
+  }
+}

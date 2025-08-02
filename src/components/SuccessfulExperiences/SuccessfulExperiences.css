@@ -1,0 +1,39 @@
+.SuccessfulExperiences {
+  margin-top: 120px;
+}
+.SuccessfulExperiences__header {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.SuccessfulExperiences__header button {
+  width: 150px;
+  height: 42px;
+  background-color: #4263eb1a;
+  color: #4263eb;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 500px;
+}
+.SuccessfulExperiences__header span{
+font-weight: 700;
+font-style: Bold;
+font-size: 32px;
+color: #343B46;
+}
+.SuccessfulExperiences__Chart{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 50px;
+}
+.SuccessfulExperiences__Chart___slider{
+    width: 478px !important;
+    height: 400px !important;
+}
+@media only screen and (max-width: 500px) {
+.SuccessfulExperiences__Chart___slider{
+ width: 320px !important;
+    height: 260px !important;
+}
+}

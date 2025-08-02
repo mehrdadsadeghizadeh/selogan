@@ -1,0 +1,32 @@
+.SalesCampaign {
+  margin-top: 120px;
+}
+.SalesCampaign__header{
+    display: flex;
+    flex-direction: column;
+}
+.SalesCampaign__header button {
+  width: 140px;
+  height: 36px;
+  padding: 8px 24px 12px 24px;
+  background-color: #4263eb1a;
+  border-radius: 500px;
+  border: none;
+  font-size: 16px;
+  font-weight: bold;
+  color: #4263eb;
+}
+.SalesCampaign__header___title{
+font-weight: 700;
+font-style: Bold;
+font-size: 32px;
+line-height: 76px;
+letter-spacing: 0px;
+text-align: right;
+text-transform: capitalize;
+color: #343B46;
+}
+.SalesCampaign__SalesCampaignBoxs{
+    display: flex;
+    justify-content: space-between;
+}

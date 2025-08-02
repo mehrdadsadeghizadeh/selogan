@@ -1,0 +1,139 @@
+.Login {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0.85;
+  background-size: cover;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("./loginImage/69103ed50b97fa947c721e06ca4d8f23b2acdb5a.png");
+  overflow-y: hidden;
+}
+.container-login {
+  display: flex;
+  justify-content: center;
+}
+.login-page {
+  margin: 120px 0 100px;
+  width: 430px;
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(10px);
+  color: white;
+  border-radius: 12px;
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.3);
+}
+.login-page .registration {
+  display: none;
+}
+.userType {
+  display: none;
+}
+.registration-company {
+  display: none;
+}
+.login-page .form {
+  padding: 2rem;
+}
+.form header {
+  font-size: 2rem;
+  font-weight: 500;
+  text-align: center;
+  margin-bottom: 1.5rem;
+  line-height: 40px;
+}
+.form input {
+  width: 100%;
+  outline: none;
+  margin-bottom: 1.3rem;
+  border-color: rgb(114, 114, 114);
+  border-radius: 25px;
+  border: none;
+  padding: 12px 12px;
+  transition: all 0.3s ease-in;
+  background-color: #ffffff0d !important;
+  color: white;
+  box-shadow: 0px 2px 3px rgba(255, 253, 253, 0.2);
+}
+.login-form__password-input {
+    -webkit-text-security: disc !important;
+    padding-block: 1px;
+    padding-inline: 2px;
+}
+.form input:focus {
+  border-bottom: 1px solid rgb(180, 177, 177);
+}
+.form a {
+  font-size: 16px;
+  color: rgb(136, 134, 134);
+  text-decoration: none;
+}
+.form a:hover {
+  text-decoration: underline;
+}
+.form-button {
+  width: 100%;
+  padding: 14px 0;
+  color: white;
+  background-color: rgba(255, 255, 255, 0.15);
+  font-size: 1.2rem;
+  font-weight: 500;
+  letter-spacing: 1px;
+  margin-top: 1.7rem;
+  cursor: pointer;
+  transition: 0.4s;
+  border-radius: 7px;
+  border: none;
+  border: 1px solid rgb(206, 203, 203);
+}
+.form-button:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
+.signup {
+  font-size: 17px;
+  text-align: center;
+  margin-top: 15px;
+}
+.signup label {
+  color: rgb(136, 134, 134);
+  cursor: pointer;
+}
+.signup label:hover {
+  text-decoration: underline;
+}
+.messagePassword {
+  margin-top: -10px;
+  font-size: 13px;
+  margin-right: 7px;
+  color: #9e9784;
+}
+.login__ask {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.login__backTOHome {
+  cursor: pointer;
+}
+
+@media only screen and (max-width: 768px) {
+  .login-page {
+    margin: 144px 0 100px;
+  }
+  .form-button {
+    padding: 12px 0;
+  }
+  .messagePassword {
+    margin-top: -14px;
+  }
+}
+@media only screen and (max-width: 450px) {
+  .login-page {
+    width: 350px;
+  }
+}
+@media only screen and (max-width: 360px) {
+  .login-page {
+    width: 100%;
+  }
+}

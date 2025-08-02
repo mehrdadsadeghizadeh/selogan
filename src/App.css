@@ -1,0 +1,37 @@
+@import url("./reset.css");
+@font-face {
+  font-family: "Vazir";
+  src: url("./font/Vazir/Vazir.ttf");
+}
+html {
+  box-sizing: border-box;
+}
+body {
+  font-family: "Vazir";
+  direction: rtl;
+  /* overflow-x: hidden; */
+}
+*,
+*::after,
+*::before {
+  box-sizing: inherit;
+  margin: 0;
+  font: inherit;
+}
+.link{
+  text-decoration: none;
+  color: unset;
+}
+.container {
+  padding: 0 64px;
+}
+@media only screen and (max-width: 960px) {
+  .container {
+  padding: 0 34px;
+}
+}
+@media only screen and (max-width: 560px) {
+  .container {
+  padding: 0 14px;
+}
+}

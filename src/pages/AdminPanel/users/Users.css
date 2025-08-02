@@ -1,0 +1,101 @@
+.Users {
+  margin: 120px 260px 0 0;
+  padding: 20px;
+}
+.Users__TableTimes {
+  margin-top: 40px;
+}
+.Users__TableTimes___title span {
+  font-size: 30px;
+  font-weight: bold;
+}
+.Users__TableTimes {
+  width: 100%;
+}
+.Users__TableTimes___items {
+  margin-top: 40px;
+}
+.Users__TableTimes___items tr {
+  height: 40px;
+  display: flex;
+  gap: 18px;
+  justify-content: space-between;
+  align-items: center;
+  text-align: right;
+  margin-top: 5px;
+  padding-right: 10px;
+  background-color: #ecfdf5;
+  color: #36bba7;
+  border: 1px solid #5ee9b5;
+  border-radius: 12px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 200ms;
+}
+.Users__TableTimes___items tr:hover {
+  background-color: #d0fae5;
+}
+.Users__TableTimes___items tr td:nth-child(1),
+.Users__TableTimes___items tr th:nth-child(1) {
+  width: 70px;
+}
+.Users__TableTimes___items tr td {
+  width: 180px;
+}
+.Users__TableTimes___items tr th {
+  width: 180px;
+}
+.Users__TableTimes___items___title {
+  border-bottom: 2px solid #5ee9b5 !important;
+  background-color: #d0fae5 !important;
+  color: #37bc7d !important;
+}
+.Users__TableTimes___items___user th button {
+  padding: 9px 22px;
+  cursor: pointer;
+  background: linear-gradient(90deg, #8598e8 0%, #4263eb 100%);
+  border: none;
+  color: white;
+  border-radius: 12px;
+  font-size: 14px;
+}
+.Users__TableTimes___items___user th:nth-child(6) button {
+  background: rgb(239, 65, 65);
+}
+.User__TableTimes___item__user___showLg , .Users__TableTimes___items___title___showLg {
+  display: none;
+}
+@media only screen and (max-width: 1200px) {
+  .Users__TableTimes___items tr {
+    font-size: 14px;
+  }
+}
+@media only screen and (max-width: 976px) {
+  .Users {
+    margin: 120px 0 0 0;
+    padding: 20px;
+  }
+  .Users__TableTimes___items tr {
+    gap: 5px;
+    padding-right: 5px;
+    font-size: 13px;
+  }
+  .Users__TableTimes___items___title___showSm,
+  .Users__TableTimes___item___user___showSm {
+    display: none;
+  }
+}
+@media only screen and (max-width: 560px) {
+  .Users {
+    padding: 10px;
+  }
+  .Users__TableTimes___items tr {
+    gap: 5px;
+    padding-right: 5px;
+    font-size: 10px;
+  }
+  .User__TableTimes___item__user___showLg , .Users__TableTimes___items___title___showLg{
+    display: block;
+  }
+}
